@@ -1,0 +1,13 @@
+**/.env
+app/data/
+__pycache__/
+**/__pycache__/
+**/.mypy_cache/
+**/data/
+*.ipynb
+temp
+scripts
+venv
+.pytest_cache
+mongo-data
+.claude

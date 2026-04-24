@@ -1,0 +1,1 @@
+from .tag import tag_controller

@@ -1,0 +1,59 @@
+services:
+  api:
+    init: true
+    container_name: autotagger-api
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    depends_on:
+      - mongo
+    networks:
+      - autotagger-net
+    restart: unless-stopped
+
+  worker:
+    init: true
+    build:
+      context: .
+      dockerfile: Dockerfile.worker
+    env_file:
+      - .env
+    depends_on:
+      - mongo
+    deploy:
+      replicas: ${WORKER_REPLICAS:-3}
+
+    mem_limit: ${WORKER_MEM_LIMIT:-1536m}
+    mem_reservation: ${WORKER_MEM_RESERVATION:-1g}
+    cpus: "${WORKER_CPUS:-1.5}"
+
+    networks:
+      - autotagger-net
+    restart: unless-stopped
+
+  mongo:
+    image: mongo:6.0
+    container_name: autotagger-mongo
+    command: ["mongod", "--wiredTigerCacheSizeGB", "0.25"]
+    env_file:
+      - .env
+    ports:
+      - "27017:27017"
+    volumes:
+      - ${MONGO_DATA_PATH:-./mongo-data}:/data/db
+
+    cpus: "1.0"
+    mem_limit: 640m
+    mem_reservation: 256m
+
+    networks:
+      - autotagger-net
+    restart: unless-stopped
+
+networks:
+  autotagger-net:
+    driver: bridge

@@ -1,0 +1,310 @@
+{
+    "batch_status": "completed",
+    "records": [
+        {
+            "custom_id": "0",
+            "status": "SUCCESS",
+            "tags": {
+                "content_domain": "product_underwriting",
+                "document_type": "policy_wordings",
+                "line_of_business": "MOTOR",
+                "product_category": "comprehensive_motor",
+                "coverage_type": [
+                    "base_cover",
+                    "exclusion"
+                ],
+                "customer_segment": [
+                    "individual"
+                ],
+                "distribution_channel": null,
+                "content_lifecycle": null,
+                "country": "India",
+                "state": "Tamil Nadu",
+                "regulator": "IRDAI",
+                "effective_date": null,
+                "expiry_date": null,
+                "version": null,
+                "language": "English",
+                "region": "India",
+                "currency": "INR",
+                "insurer": "Cholamandalam MS General Insurance Company Limited",
+                "policy_id": "IRDAN123RP0001V03100001",
+                "key_phrases": [
+                    "MOTOR PRIVATE CAR PACKAGE POLICY",
+                    "Insureds Declared Value (IDV)",
+                    "Section I Loss of or Damage to the Vehicle Insured",
+                    "Liability to Third Parties",
+                    "Personal Accident Cover for Owner-Driver",
+                    "No Claim Bonus",
+                    "Geographical Area",
+                    "IRDAI Regn.",
+                    "UIN IRDAN123RP0001V03100001"
+                ],
+                "user_query_intents": [
+                    "product_underwriting",
+                    "legal_compliance_regulatory"
+                ]
+            }
+        },
+        {
+            "custom_id": "1",
+            "status": "SUCCESS",
+            "tags": {
+                "content_domain": "product_underwriting",
+                "document_type": "policy_wordings",
+                "line_of_business": "MOTOR",
+                "product_category": "comprehensive_motor",
+                "coverage_type": [
+                    "base_cover",
+                    "exclusion"
+                ],
+                "customer_segment": [
+                    "individual"
+                ],
+                "distribution_channel": null,
+                "content_lifecycle": null,
+                "country": "India",
+                "state": "Tamil Nadu",
+                "regulator": "IRDAI",
+                "effective_date": null,
+                "expiry_date": null,
+                "version": null,
+                "language": "English",
+                "region": null,
+                "currency": "INR",
+                "insurer": "Cholamandalam MS General Insurance Company Limited",
+                "policy_id": "IRDAN123RP0002V02200203",
+                "key_phrases": [
+                    "MOTOR TWO-WHEELERS PACKAGE POLICY",
+                    "IDV",
+                    "Depreciation",
+                    "No Claim Bonus",
+                    "Endorsements",
+                    "Personal Accident cover",
+                    "Liability to Third Parties"
+                ],
+                "user_query_intents": [
+                    "What are the coverages under Motor Two-Wheelers Package Policy?",
+                    "What is the Insured Declared Value (IDV) and its depreciation schedule?",
+                    "How is No Claim Bonus calculated and how does it apply on renewal?",
+                    "What are the extensions/endorsements available for this policy?",
+                    "What is the scope of liability to third parties and owner-driver PA cover?"
+                ]
+            }
+        },
+        {
+            "custom_id": "2",
+            "status": "SUCCESS",
+            "tags": {
+                "content_domain": "product_underwriting",
+                "document_type": "policy_wordings",
+                "line_of_business": "MOTOR",
+                "product_category": "comprehensive_motor",
+                "coverage_type": [
+                    "base_cover",
+                    "exclusion"
+                ],
+                "customer_segment": [
+                    "individual"
+                ],
+                "distribution_channel": null,
+                "content_lifecycle": null,
+                "country": "India",
+                "state": null,
+                "regulator": "IRDAI",
+                "effective_date": null,
+                "expiry_date": null,
+                "version": null,
+                "language": "English",
+                "region": "India",
+                "currency": "INR",
+                "insurer": "The Oriental Insurance Company Limited",
+                "policy_id": "IRDAN556RP0006V02201819",
+                "key_phrases": [
+                    "Two Wheeler Policy – Bundled",
+                    "IDV",
+                    "Depreciation",
+                    "Section I Loss of or Damage to the Vehicle Insured",
+                    "Section II Liability to Third Parties",
+                    "Personal Accident Cover",
+                    "Endorsements",
+                    "IRDAI Regulations",
+                    "Ombudsman information"
+                ],
+                "user_query_intents": [
+                    "policy_terms_and_conditions",
+                    "how_IDV_is_fixed_and_depreciation_applies",
+                    "how_third_party_liability_limits_work",
+                    "details_of_personal_accident_cover",
+                    "information_on_endorsements",
+                    "claim_process_and_required_documents",
+                    "geographical_extension_clauses",
+                    "cancellation_and_refund_rules"
+                ]
+            }
+        },
+        {
+            "custom_id": "3",
+            "status": "ERROR",
+            "tags": null
+        },
+        {
+            "custom_id": "4",
+            "status": "SUCCESS",
+            "tags": {
+                "content_domain": "product_underwriting",
+                "document_type": "policy_wordings",
+                "line_of_business": "MOTOR",
+                "product_category": "comprehensive_motor",
+                "coverage_type": [
+                    "base_cover",
+                    "exclusion"
+                ],
+                "customer_segment": [
+                    "corporate"
+                ],
+                "distribution_channel": null,
+                "content_lifecycle": null,
+                "country": "India",
+                "state": "Tamil Nadu",
+                "regulator": "IRDAI",
+                "effective_date": null,
+                "expiry_date": null,
+                "version": null,
+                "language": "English",
+                "region": "India",
+                "currency": "INR",
+                "insurer": "Cholamandalam MS General Insurance Company Limited",
+                "policy_id": "IRDAN123RP0003V03100001",
+                "key_phrases": [
+                    "Policy Wording",
+                    "Motor Commercial Vehicle Package Policy",
+                    "Insured Declared Value (IDV)",
+                    "No Claim Bonus (NCB)",
+                    "Section I – Loss of or Damage to the Vehicle Insured",
+                    "Section II – Liability to Third Parties",
+                    "IRDAI Regn. No. 123",
+                    "IDV schedule",
+                    "Geographical Area Endorsement (IMT)"
+                ],
+                "user_query_intents": [
+                    "product_underwriting",
+                    "customer_experience_servicing",
+                    "legal_compliance_regulatory"
+                ]
+            }
+        },
+        {
+            "custom_id": "5",
+            "status": "SUCCESS",
+            "tags": {
+                "content_domain": "product_underwriting",
+                "document_type": "policy_wordings",
+                "line_of_business": "MOTOR",
+                "product_category": "comprehensive_motor",
+                "coverage_type": [
+                    "base_cover",
+                    "add_on_rider"
+                ],
+                "customer_segment": [
+                    "corporate",
+                    "sme"
+                ],
+                "distribution_channel": null,
+                "content_lifecycle": null,
+                "country": "India",
+                "state": null,
+                "regulator": "IRDAI",
+                "effective_date": null,
+                "expiry_date": null,
+                "version": null,
+                "language": "English",
+                "region": "India",
+                "currency": "INR",
+                "insurer": "ICICI Lombard General Insurance Company Limited",
+                "policy_id": "IRDAN115RP0013V01200203",
+                "key_phrases": [
+                    "Goods Carrying Vehicle Package Policy",
+                    "UIN: IRDAN115RP0013V01200203",
+                    "IDV",
+                    "Depreciation schedule",
+                    "Owner-driver",
+                    "Personal Accident Cover",
+                    "Endorsements",
+                    "IMT 11"
+                ],
+                "user_query_intents": [
+                    "What is covered under Goods Carrying Vehicle Package Policy?",
+                    "What are the add-on endorsements available?",
+                    "How is IDV calculated and what depreciation applies?",
+                    "What are the deductibles and No Claim Bonus rules?",
+                    "What is the claim process and settlement procedure?"
+                ]
+            }
+        },
+        {
+            "custom_id": "6",
+            "status": "SUCCESS",
+            "tags": {
+                "content_domain": "product_underwriting",
+                "document_type": "policy_wordings",
+                "line_of_business": "MOTOR",
+                "product_category": "comprehensive_motor",
+                "coverage_type": [
+                    "base_cover",
+                    "add_on_rider",
+                    "exclusion"
+                ],
+                "customer_segment": [
+                    "corporate"
+                ],
+                "distribution_channel": null,
+                "content_lifecycle": null,
+                "country": "India",
+                "state": null,
+                "regulator": "IRDAI",
+                "effective_date": null,
+                "expiry_date": null,
+                "version": null,
+                "language": "English",
+                "region": "INDIA",
+                "currency": "INR",
+                "insurer": "ICICI Lombard General Insurance Company Limited",
+                "policy_id": "IRDAN115RP0015V01200203",
+                "key_phrases": [
+                    "MISCELLANEOUS VEHICLE PACKAGE POLICY WORDING",
+                    "UIN IRDAN115RP0015V01200203",
+                    "IDV",
+                    "SUM INSURED",
+                    "No Claim Bonus",
+                    "Geographical Area",
+                    "Endorsements",
+                    "Motor Vehicles Act, 1988",
+                    "IRDA Grievance"
+                ],
+                "user_query_intents": [
+                    "coverage_details",
+                    "claim_process",
+                    "premium_discounts",
+                    "endorsements",
+                    "geographical_coverage"
+                ]
+            }
+        },
+        {
+            "custom_id": "7",
+            "status": "ERROR",
+            "tags": null
+        },
+        {
+            "custom_id": "8",
+            "status": "ERROR",
+            "tags": null
+        },
+        {
+            "custom_id": "9",
+            "status": "ERROR",
+            "tags": null
+        }
+    ]
+}
